@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RadGen AI — Radiology Report Generation System
 ## 24-Hour Medicathon Project | Biomedical Engineering
 
@@ -28,3 +29,7 @@ Input (DICOM/JPEG) → CLAHE Preprocessing → CheXNet Classification → Claude
 
 ### Team
 Biomedical Engineering Medicathon Team
+=======
+# Radgen-AI
+a project about generating a report based on uploaded chest x ray
+>>>>>>> 0a55a3a1468aa778bcd89645f1d2dbca7d3e7a4f
