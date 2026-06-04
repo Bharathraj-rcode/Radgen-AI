@@ -1,0 +1,19 @@
+{
+  "snomed_radiology_terms": [
+    { "code": "233604007", "term": "Pneumonia", "hierarchy": "Disorder" },
+    { "code": "8186001",   "term": "Cardiomegaly", "hierarchy": "Morphological abnormality" },
+    { "code": "34018000",  "term": "Lobar consolidation", "hierarchy": "Morphological abnormality" },
+    { "code": "60046008",  "term": "Pulmonary infiltrate", "hierarchy": "Morphological abnormality" },
+    { "code": "233707008", "term": "Pleural effusion", "hierarchy": "Disorder" },
+    { "code": "36118008",  "term": "Pneumothorax", "hierarchy": "Disorder" },
+    { "code": "46847001",  "term": "Lung atelectasis", "hierarchy": "Disorder" },
+    { "code": "87433001",  "term": "Pulmonary emphysema", "hierarchy": "Disorder" },
+    { "code": "51615001",  "term": "Fibrosis of lung", "hierarchy": "Morphological abnormality" },
+    { "code": "11468004",  "term": "Ground-glass opacity", "hierarchy": "Finding" },
+    { "code": "274160000", "term": "Pulmonary nodule", "hierarchy": "Finding" },
+    { "code": "23895008",  "term": "Air bronchogram", "hierarchy": "Finding" },
+    { "code": "68172002",  "term": "Blunting of costophrenic angle", "hierarchy": "Finding" },
+    { "code": "56689007",  "term": "Hilar lymphadenopathy", "hierarchy": "Finding" },
+    { "code": "168994001", "term": "Chest X-ray normal", "hierarchy": "Finding" }
+  ]
+}

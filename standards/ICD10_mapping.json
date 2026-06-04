@@ -1,0 +1,32 @@
+{
+  "radiology_icd10_codes": {
+    "respiratory": {
+      "J18.9": "Pneumonia, unspecified organism",
+      "J18.1": "Lobar pneumonia, unspecified organism",
+      "J93.9": "Pneumothorax, unspecified",
+      "J90": "Pleural effusion, not elsewhere classified",
+      "J98.11": "Atelectasis",
+      "J43.9": "Emphysema, unspecified",
+      "J84.10": "Pulmonary fibrosis, unspecified",
+      "J81.0": "Acute pulmonary edema",
+      "J80": "Acute respiratory distress syndrome",
+      "J98.19": "Other pulmonary collapse"
+    },
+    "cardiac": {
+      "I51.7": "Cardiomegaly",
+      "I26.99": "Other pulmonary embolism without acute cor pulmonale",
+      "I25.10": "Atherosclerotic heart disease",
+      "I50.9": "Heart failure, unspecified"
+    },
+    "neoplastic": {
+      "C34.10": "Malignant neoplasm of upper lobe, bronchus or lung, unspecified",
+      "C34.30": "Malignant neoplasm of lower lobe, bronchus or lung, unspecified",
+      "R91.1": "Solitary pulmonary nodule",
+      "R91.8": "Other nonspecific abnormal finding of lung field"
+    },
+    "normal": {
+      "Z00.00": "Encounter for general adult medical examination without abnormal findings",
+      "Z87.891": "Personal history of other specified conditions"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "report_id": "demo-radgen-001",
+  "timestamp": "2025-01-15T09:30:00Z",
+  "modality": "CXR",
+  "body_region": "Chest",
+  "severity": "ABNORMAL",
+  "confidence_score": 0.88,
+  "requires_radiologist_review": false,
+  "indication": "62-year-old male with productive cough, fever 38.5°C x 5 days. Smoker. Rule out pneumonia.",
+  "technique": "PA chest radiograph obtained in full inspiration. Digital acquisition. Adequate technical quality. No prior studies available for comparison.",
+  "findings": {
+    "lungs": "Patchy airspace opacity in right lower lobe consistent with consolidation. Left lung clear. No pneumothorax.",
+    "pleura": "No pleural effusion identified bilaterally. No pleural thickening.",
+    "mediastinum": "Mediastinum midline. No widening. No hilar lymphadenopathy.",
+    "cardiac_silhouette": "Mildly enlarged cardiac silhouette (CTR ~0.52). No acute cardiomediastinal abnormality.",
+    "bones": "Visualized osseous structures intact. No acute rib fracture. No lytic lesion.",
+    "soft_tissues": "Unremarkable soft tissues. No subcutaneous emphysema.",
+    "other": "No free air under diaphragm. No foreign body."
+  },
+  "impression": "Right lower lobe consolidation most consistent with community-acquired pneumonia. Mild cardiomegaly noted (CTR 0.52) — correlate clinically.",
+  "recommendation": "Clinical correlation and antibiotic therapy recommended. Follow-up CXR in 4-6 weeks to confirm resolution. If no clinical improvement at 48-72 hours, consider CT chest with contrast.",
+  "icd10_codes": ["J18.9 - Pneumonia, unspecified organism", "I51.7 - Cardiomegaly"],
+  "snomed_terms": ["233604007 - Pneumonia", "8186001 - Cardiomegaly", "34018000 - Lobar consolidation"],
+  "acr_category": "Consolidation — moderate grade",
+  "differential_diagnosis": [
+    { "condition": "Community-acquired Pneumonia", "probability": "72%" },
+    { "condition": "Aspiration Pneumonitis", "probability": "14%" },
+    { "condition": "Pulmonary Edema", "probability": "8%" },
+    { "condition": "Atelectasis", "probability": "6%" }
+  ]
+}
