@@ -1,35 +1,53 @@
-<<<<<<< HEAD
-# RadGen AI — Radiology Report Generation System
-## 24-Hour Medicathon Project | Biomedical Engineering
+# 🫁 RadGen AI — Chest X-Ray Report Generator
 
-### Quick Start
+An AI-powered radiology report generation system that analyzes chest X-ray images using DenseNet121 and generates structured diagnostic reports via Claude API.
+
+## 🔍 Features
+- Chest X-ray classification using DenseNet121 (trained on ChestX-ray14 dataset)
+- AI-generated diagnostic reports using Claude API
+- Offline template-based report fallback
+- FHIR-formatted structured output
+- Flask backend with HTML/CSS/JS frontend
+
+## 🛠️ Tech Stack
+| Layer | Technology |
+|---|---|
+| Deep Learning Model | DenseNet121 |
+| AI Report Generation | Claude API (Anthropic) |
+| Backend | Python, Flask |
+| Frontend | HTML, CSS, JavaScript |
+| Output Standard | FHIR, JSON |
+
+## 🚀 How It Works
+1. Upload a chest X-ray image
+2. DenseNet121 classifies pathologies
+3. Claude API generates a structured radiology report
+4. Report is formatted as FHIR-compliant JSON output
+
+## 📁 Project Structure
+RadGen-AI/
+├── backend/
+│   ├── app.py
+│   ├── classifier.py
+│   ├── report_generator.py
+│   ├── fhir_formatter.py
+│   ├── preprocess.py
+│   └── safety_guard.py
+├── frontend/
+│   ├── index.html
+│   ├── app.js
+│   └── style.css
+├── models/
+│   └── chexnet.pth
+├── data/
+└── requirements.txt
+
+## ⚙️ Setup
 ```bash
-cd backend
 pip install -r requirements.txt
-export ANTHROPIC_API_KEY=your_key_here
-python app.py
+python backend/app.py
 ```
-Open `frontend/index.html` in browser. Click **Load Demo** for instant results.
 
-### Architecture
-Input (DICOM/JPEG) → CLAHE Preprocessing → CheXNet Classification → Claude LLM Report → Safety Guard → FHIR R4 Output
-
-### Standards Compliance
-- ACR Practice Parameter 2020 (5-section report)
-- FHIR R4 DiagnosticReport resource
-- ICD-10-CM + SNOMED-CT coded outputs
-- FDA 510(k) AI/ML-Based SaMD pathway
-- HIPAA-ready (no PHI retained)
-- CheXNet DenseNet-121 (NIH ChestX-ray14, AUC 0.863)
-
-### API Endpoints
-- `GET  /health` — System status
-- `POST /analyze` — Full analysis (image + metadata)
-- `GET  /demo` — Pre-generated demo report (no image needed)
-
-### Team
-Biomedical Engineering Medicathon Team
-=======
-# Radgen-AI
-a project about generating a report based on uploaded chest x ray
->>>>>>> 0a55a3a1468aa778bcd89645f1d2dbca7d3e7a4f
+## 👨‍💻 Author
+Bharath — Biomedical Engineering, Excel Engineering College  
+[GitHub](https://github.com/Bharathraj-rcode)
